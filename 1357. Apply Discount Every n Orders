@@ -1,4 +1,4 @@
-# Time Complexity: O(n)
+# Time Complexity: O(p) for customer, O(m) for getBill
 # Space Complexity: O(n)
 
 class Cashier {
