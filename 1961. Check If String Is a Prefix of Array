@@ -1,0 +1,24 @@
+# Time Complexity: O(k*n)
+# Space Complexity: O(1)
+
+class Solution {
+    public boolean isPrefixString(String s, String[] words) {
+        int n = s.length();
+        int i = 0;
+
+        for (String word : words) {
+            if (i + word.length() > n)
+                return false;
+
+            for (int j = 0; j < word.length(); j++) {
+                if (s.charAt(i) != word.charAt(j))
+                    return false;
+                i++;
+            }
+            if (i == n)
+                return true;
+        }
+
+        return false;
+    }
+}
